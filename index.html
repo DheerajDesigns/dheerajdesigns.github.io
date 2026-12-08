@@ -9,9 +9,9 @@
 <meta property="og:description" content="Small, careful apps for the decisions that matter. By Dheeraj Designs.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://dheerajdesigns.github.io/">
-<meta name="theme-color" content="#312E81" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0F0D1F" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='512' y2='512' gradientUnits='userSpaceOnUse'%3E%3Cstop offset='0' stop-color='%23312E81'/%3E%3Cstop offset='1' stop-color='%237C3AED'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='116' fill='url(%23g)'/%3E%3Ccircle cx='256' cy='318' r='80' fill='none' stroke='%23fff' stroke-width='44'/%3E%3Cline x1='336' y1='118' x2='336' y2='398' stroke='%23fff' stroke-width='44' stroke-linecap='round'/%3E%3Cpath d='M200 134C204 159 211 166 236 170C211 174 204 181 200 206C196 181 189 174 164 170C189 166 196 159 200 134Z' fill='%23FBBF24'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#590D17" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#180C0D" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='512' y2='512' gradientUnits='userSpaceOnUse'%3E%3Cstop offset='0' stop-color='%23590D17'/%3E%3Cstop offset='1' stop-color='%23E01F2C'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='116' fill='url(%23g)'/%3E%3Ccircle cx='256' cy='318' r='80' fill='none' stroke='%23fff' stroke-width='44'/%3E%3Cline x1='336' y1='118' x2='336' y2='398' stroke='%23fff' stroke-width='44' stroke-linecap='round'/%3E%3Cpath d='M200 134C204 159 211 166 236 170C211 174 204 181 200 206C196 181 189 174 164 170C189 166 196 159 200 134Z' fill='%23FBBF24'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&display=swap" rel="stylesheet">
@@ -19,21 +19,21 @@
 /* ─────────────────────────────────────────────────────────────
    Design tokens. Every colour, size and space on this page comes
    from one of these scales — nothing is hand-picked inline.
-   Brand: indigo → violet with a gold accent (the dmagical mark).
+   Brand: deep crimson → red with a gold accent (the dmagical mark).
    ───────────────────────────────────────────────────────────── */
 :root {
-  --indigo-deep: hsl(245 50% 26%);
-  --violet-mid:  hsl(262 62% 47%);
-  --violet:      hsl(262 83% 58%);
+  --brand-deep: hsl(352 74% 20%);
+  --brand-mid:  hsl(354 70% 36%);
+  --brand:      hsl(356 76% 50%);
   --gold:        hsl(43 96% 56%);
 
-  --n-0:   hsl(250 60% 99%);
-  --n-50:  hsl(250 40% 97%);
-  --n-200: hsl(250 22% 89%);
-  --n-300: hsl(250 16% 80%);
-  --n-500: hsl(250 10% 48%);
-  --n-600: hsl(250 12% 38%);
-  --n-900: hsl(250 30% 11%);
+  --n-0:   hsl(355 60% 99%);
+  --n-50:  hsl(355 40% 97%);
+  --n-200: hsl(355 22% 89%);
+  --n-300: hsl(355 16% 80%);
+  --n-500: hsl(355 10% 48%);
+  --n-600: hsl(355 12% 38%);
+  --n-900: hsl(355 30% 11%);
 
   --bg:        var(--n-50);
   --surface:   hsl(0 0% 100%);
@@ -43,11 +43,11 @@
   --faint:     var(--n-500);
   --line:      var(--n-200);
   --line-2:    var(--n-300);
-  --accent:    hsl(262 70% 46%);
-  --accent-bg: hsl(262 70% 96%);
+  --accent:    hsl(354 72% 44%);
+  --accent-bg: hsl(354 70% 96%);
   --gold-ink:  hsl(36 90% 34%);
   --gold-bg:   hsl(43 96% 93%);
-  --on-brand:  hsl(250 60% 99%);
+  --on-brand:  hsl(355 60% 99%);
 
   --t-xs: .75rem; --t-sm: .875rem; --t-base: 1rem; --t-md: 1.125rem;
   --t-lg: 1.25rem; --t-xl: 1.5rem; --t-2xl: 1.875rem; --t-3xl: 2.25rem;
@@ -56,19 +56,19 @@
   --s-6: 32px; --s-7: 48px; --s-8: 64px; --s-9: 96px; --s-10: 128px;
 
   --r-sm: 8px; --r-md: 14px; --r-lg: 20px; --r-full: 999px;
-  --e-1: 0 1px 2px hsl(250 30% 15% / .06), 0 1px 3px hsl(250 30% 15% / .04);
-  --e-2: 0 1px 2px hsl(250 30% 15% / .07), 0 6px 16px hsl(250 30% 15% / .06);
-  --e-3: 0 2px 4px hsl(250 30% 15% / .07), 0 16px 40px hsl(250 30% 15% / .09);
+  --e-1: 0 1px 2px hsl(355 30% 15% / .06), 0 1px 3px hsl(355 30% 15% / .04);
+  --e-2: 0 1px 2px hsl(355 30% 15% / .07), 0 6px 16px hsl(355 30% 15% / .06);
+  --e-3: 0 2px 4px hsl(355 30% 15% / .07), 0 16px 40px hsl(355 30% 15% / .09);
 
   --display: 'Poppins', ui-sans-serif, system-ui, sans-serif;
   --body: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: hsl(250 32% 7%); --surface: hsl(250 26% 11%); --surface-2: hsl(250 24% 13%);
-    --text: hsl(250 30% 95%); --muted: hsl(250 14% 70%); --faint: hsl(250 12% 56%);
-    --line: hsl(250 20% 20%); --line-2: hsl(250 18% 28%);
-    --accent: hsl(262 85% 76%); --accent-bg: hsl(262 40% 18%);
+    --bg: hsl(355 32% 7%); --surface: hsl(355 26% 11%); --surface-2: hsl(355 24% 13%);
+    --text: hsl(355 30% 95%); --muted: hsl(355 14% 70%); --faint: hsl(355 12% 56%);
+    --line: hsl(355 20% 20%); --line-2: hsl(355 18% 28%);
+    --accent: hsl(354 85% 76%); --accent-bg: hsl(354 40% 18%);
     --gold-ink: hsl(43 96% 64%); --gold-bg: hsl(40 50% 15%);
     --e-1: 0 1px 2px hsl(0 0% 0% / .4);
     --e-2: 0 1px 2px hsl(0 0% 0% / .4), 0 6px 18px hsl(0 0% 0% / .3);
@@ -76,10 +76,10 @@
   }
 }
 :root[data-theme="dark"] {
-  --bg: hsl(250 32% 7%); --surface: hsl(250 26% 11%); --surface-2: hsl(250 24% 13%);
-  --text: hsl(250 30% 95%); --muted: hsl(250 14% 70%); --faint: hsl(250 12% 56%);
-  --line: hsl(250 20% 20%); --line-2: hsl(250 18% 28%);
-  --accent: hsl(262 85% 76%); --accent-bg: hsl(262 40% 18%);
+  --bg: hsl(355 32% 7%); --surface: hsl(355 26% 11%); --surface-2: hsl(355 24% 13%);
+  --text: hsl(355 30% 95%); --muted: hsl(355 14% 70%); --faint: hsl(355 12% 56%);
+  --line: hsl(355 20% 20%); --line-2: hsl(355 18% 28%);
+  --accent: hsl(354 85% 76%); --accent-bg: hsl(354 40% 18%);
   --gold-ink: hsl(43 96% 64%); --gold-bg: hsl(40 50% 15%);
   --e-1: 0 1px 2px hsl(0 0% 0% / .4);
   --e-2: 0 1px 2px hsl(0 0% 0% / .4), 0 6px 18px hsl(0 0% 0% / .3);
@@ -112,7 +112,7 @@ h3 { font-size: var(--t-md); letter-spacing: -.01em; line-height: 1.35; }
 
 /* ── logo ── */
 .lockup { display: inline-flex; align-items: center; gap: var(--s-3); text-decoration: none; }
-.mark { width: 36px; height: 36px; display: block; flex: none; filter: drop-shadow(0 1px 2px hsl(250 40% 20% / .25)); }
+.mark { width: 36px; height: 36px; display: block; flex: none; filter: drop-shadow(0 1px 2px hsl(355 40% 20% / .25)); }
 .wordmark { font-family: var(--display); font-weight: 600; font-size: var(--t-md); letter-spacing: -.03em; line-height: 1; }
 .wordmark .soft { color: var(--muted); font-weight: 500; }
 
@@ -133,11 +133,11 @@ header.stuck { border-bottom-color: var(--line); }
 /* ── hero ── */
 .hero {
   position: relative; overflow: hidden; color: var(--on-brand);
-  background: linear-gradient(142deg, var(--indigo-deep) 0%, var(--violet-mid) 56%, var(--violet) 100%);
+  background: linear-gradient(142deg, var(--brand-deep) 0%, var(--brand-mid) 56%, var(--brand) 100%);
 }
 .hero::after {
   content: ""; position: absolute; inset: 0; pointer-events: none;
-  background: radial-gradient(55% 70% at 80% 30%, hsl(43 96% 56% / .16), transparent 70%);
+  background: radial-gradient(55% 70% at 80% 30%, hsl(0 0% 100% / .10), transparent 70%);
 }
 .hero .sparks { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .hero-inner {
@@ -149,20 +149,20 @@ header.stuck { border-bottom-color: var(--line); }
   font-size: clamp(2.1rem, 6.2vw, 3.5rem); line-height: 1.06;
   letter-spacing: -.035em; margin: 0 0 var(--s-5); max-width: 15ch;
 }
-.hero p.lede { margin: 0; font-size: var(--t-md); line-height: 1.6; color: hsl(250 60% 97% / .84); max-width: 48ch; }
-.by { display: inline-flex; align-items: center; gap: var(--s-2); font-size: var(--t-sm); color: hsl(250 60% 97% / .74); margin: 0 0 var(--s-4); }
-.by b { font-weight: 600; color: hsl(250 60% 98% / .96); }
+.hero p.lede { margin: 0; font-size: var(--t-md); line-height: 1.6; color: hsl(355 60% 97% / .84); max-width: 48ch; }
+.by { display: inline-flex; align-items: center; gap: var(--s-2); font-size: var(--t-sm); color: hsl(355 60% 97% / .74); margin: 0 0 var(--s-4); }
+.by b { font-weight: 600; color: hsl(355 60% 98% / .96); }
 .cta-row { display: flex; flex-wrap: wrap; gap: var(--s-3); margin-top: var(--s-6); }
 .btn {
   display: inline-flex; align-items: center; gap: var(--s-2);
   font-size: var(--t-sm); font-weight: 600; text-decoration: none;
   padding: 11px 18px; border-radius: var(--r-full);
 }
-.btn-light { background: var(--on-brand); color: var(--indigo-deep); box-shadow: 0 1px 2px hsl(250 40% 10% / .2); }
+.btn-light { background: var(--on-brand); color: var(--brand-deep); box-shadow: 0 1px 2px hsl(355 40% 10% / .2); }
 .btn-light:hover { background: hsl(0 0% 100%); }
-.btn-ghost { color: var(--on-brand); border: 1px solid hsl(250 60% 97% / .35); }
-.btn-ghost:hover { background: hsl(250 60% 97% / .08); }
-.hero-mark { width: 200px; height: 200px; filter: drop-shadow(0 18px 40px hsl(250 60% 8% / .35)); }
+.btn-ghost { color: var(--on-brand); border: 1px solid hsl(355 60% 97% / .35); }
+.btn-ghost:hover { background: hsl(355 60% 97% / .08); }
+.hero-mark { width: 200px; height: 200px; filter: drop-shadow(0 18px 40px hsl(355 60% 8% / .35)); }
 
 /* ── sections ── */
 section { padding-block: var(--s-9); }
@@ -210,7 +210,7 @@ section { padding-block: var(--s-9); }
 .feats li { position: relative; padding-left: 26px; font-size: var(--t-sm); line-height: 1.5; }
 .feats li::before {
   content: ""; position: absolute; left: 0; top: 2px; width: 16px; height: 16px; border-radius: 50%;
-  background: var(--accent-bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2l2.2 2.2 4.8-4.8' fill='none' stroke='%236D3BD6' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat;
+  background: var(--accent-bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2l2.2 2.2 4.8-4.8' fill='none' stroke='%23C11F30' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat;
 }
 .feats li b { font-weight: 600; }
 .feats li span { color: var(--muted); }
@@ -272,7 +272,7 @@ footer { padding-block: var(--s-7); }
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <linearGradient id="dm-bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#312E81"/><stop offset="1" stop-color="#7C3AED"/>
+      <stop offset="0" stop-color="#590D17"/><stop offset="1" stop-color="#E01F2C"/>
     </linearGradient>
     <radialGradient id="dm-sheen" cx="150" cy="90" r="360" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
