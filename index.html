@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dmagicalapps</title>
+<meta name="description" content="dmagicalapps by Dheeraj Designs — Android apps that do the arithmetic you would rather not do by hand.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>">
+<style>
+  :root {
+    --bg: hsl(40 30% 97%);
+    --surface: hsl(0 0% 100%);
+    --text: hsl(220 18% 14%);
+    --muted: hsl(220 10% 42%);
+    --faint: hsl(220 10% 58%);
+    --line: hsl(220 14% 89%);
+    --accent: hsl(28 82% 46%);
+    --accent-soft: hsl(34 90% 95%);
+    --shadow: 0 1px 2px hsl(220 20% 20% / .06), 0 8px 24px hsl(220 20% 20% / .05);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: hsl(224 22% 9%);
+      --surface: hsl(224 20% 13%);
+      --text: hsl(220 18% 94%);
+      --muted: hsl(220 12% 68%);
+      --faint: hsl(220 10% 52%);
+      --line: hsl(224 16% 22%);
+      --accent: hsl(34 90% 62%);
+      --accent-soft: hsl(30 40% 18%);
+      --shadow: 0 1px 2px hsl(0 0% 0% / .3), 0 8px 28px hsl(0 0% 0% / .28);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: hsl(224 22% 9%);
+    --surface: hsl(224 20% 13%);
+    --text: hsl(220 18% 94%);
+    --muted: hsl(220 12% 68%);
+    --faint: hsl(220 10% 52%);
+    --line: hsl(224 16% 22%);
+    --accent: hsl(34 90% 62%);
+    --accent-soft: hsl(30 40% 18%);
+    --shadow: 0 1px 2px hsl(0 0% 0% / .3), 0 8px 28px hsl(0 0% 0% / .28);
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 96px 16px 64px;
+  }
+  @media (max-width: 600px) { .wrap { padding-top: 56px; } }
+
+  .mark {
+    width: 56px; height: 56px;
+    border-radius: 16px;
+    display: grid; place-items: center;
+    background: linear-gradient(145deg, var(--accent), hsl(14 78% 52%));
+    color: hsl(40 100% 98%);
+    font-size: 26px; line-height: 1;
+    box-shadow: var(--shadow);
+    margin-bottom: 28px;
+  }
+
+  h1 {
+    font-size: clamp(2rem, 7vw, 2.75rem);
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+    margin: 0 0 6px;
+    font-weight: 680;
+  }
+  .by {
+    margin: 0 0 20px;
+    color: var(--muted);
+    font-size: 1rem;
+  }
+  .lede {
+    margin: 0 0 56px;
+    font-size: 1.125rem;
+    color: var(--muted);
+    max-width: 34em;
+  }
+
+  h2 {
+    font-size: .8125rem;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    color: var(--faint);
+    font-weight: 620;
+    margin: 0 0 16px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 24px;
+    box-shadow: var(--shadow);
+  }
+  .card h3 {
+    margin: 0 0 6px;
+    font-size: 1.1875rem;
+    letter-spacing: -0.01em;
+    font-weight: 640;
+  }
+  .card p {
+    margin: 0 0 18px;
+    color: var(--muted);
+  }
+  .tag {
+    display: inline-block;
+    font-size: .75rem;
+    font-weight: 600;
+    letter-spacing: .02em;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border-radius: 999px;
+    padding: 3px 11px;
+  }
+  .card a {
+    color: var(--text);
+    text-decoration-color: var(--line);
+    text-underline-offset: 3px;
+    font-size: .9375rem;
+  }
+  .card a:hover { text-decoration-color: var(--accent); }
+
+  footer {
+    margin-top: 64px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+    color: var(--faint);
+    font-size: .875rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    justify-content: space-between;
+  }
+  footer a { color: var(--faint); text-underline-offset: 3px; }
+  footer a:hover { color: var(--text); }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="mark" aria-hidden="true">✦</div>
+
+    <h1>dmagicalapps</h1>
+    <p class="by">by Dheeraj Designs</p>
+    <p class="lede">
+      Android apps that do the arithmetic you would rather not do by hand —
+      built carefully, and honest about what they estimate.
+    </p>
+
+    <h2>Apps</h2>
+    <div class="card">
+      <span class="tag">In closed testing</span>
+      <h3 style="margin-top:12px">Dream Home Budget Calculator</h3>
+      <p>
+        Buying or building a home costs more than the price you are quoted.
+        This adds up stamp duty, GST, registration and the rest of it, line by
+        line, before you commit.
+      </p>
+      <a href="https://dheerajdesigns.github.io/dream-home-privacy/">Privacy policy</a>
+    </div>
+
+    <footer>
+      <span>&copy; 2026 Dheeraj Designs</span>
+      <a href="https://github.com/DheerajDesigns">GitHub</a>
+    </footer>
+  </main>
+</body>
+</html>
