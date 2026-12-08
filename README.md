@@ -1,6 +1,6 @@
 # dheerajdesigns.github.io
 
-The **dmagical apps** developer site, by Dheeraj Designs —, served at <https://dheerajdesigns.github.io>.
+The **dmagical apps** developer site, by Dheeraj Designs, served at <https://dheerajdesigns.github.io>.
 
 The mark is the dmagical logo from `brand/dmagical-icon.html` in the
 `dream-home-budget-calculator` repo, inlined as an SVG symbol. The page's colours,
