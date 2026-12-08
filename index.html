@@ -131,7 +131,8 @@ header.stuck { border-bottom-color: var(--line); }
 .bar nav { display: flex; align-items: center; gap: var(--s-5); }
 .bar nav a { font-size: var(--t-sm); color: var(--muted); text-decoration: none; font-weight: 500; }
 .bar nav a:hover { color: var(--text); }
-@media (max-width: 560px) { .bar nav a.hide-sm { display: none; } }
+@media (max-width: 560px) { .bar nav a.hide-sm { display: none; } .bar nav { gap: var(--s-4); } }
+.bar .wordmark { white-space: nowrap; }
 .theme-btn {
   display: inline-grid; place-items: center; width: 36px; height: 36px; padding: 0;
   border: 1px solid var(--line); border-radius: 999px; background: transparent;
