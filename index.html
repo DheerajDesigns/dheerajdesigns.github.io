@@ -94,7 +94,9 @@ body {
   font-family: var(--body); font-size: var(--t-base); line-height: 1.65;
   -webkit-font-smoothing: antialiased;
 }
-img { max-width: 100%; display: block; }
+/* height:auto lets the width/height attributes set the aspect ratio without pinning the
+   height — without it a 520x924 image squeezed to 150px wide stays 924px tall. */
+img { max-width: 100%; height: auto; display: block; }
 a { color: inherit; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: var(--r-sm); }
 
@@ -220,7 +222,7 @@ section { padding-block: var(--s-9); }
 .shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-4); align-items: start; }
 .shots figure { margin: 0; }
 .shots figure:nth-child(2) { margin-top: var(--s-7); }
-.shots img { width: 100%; border-radius: var(--r-md); border: 1px solid var(--line); box-shadow: var(--e-3); }
+.shots img { width: 100%; height: auto; aspect-ratio: 520 / 924; object-fit: cover; border-radius: var(--r-md); border: 1px solid var(--line); box-shadow: var(--e-3); }
 .shots figcaption { margin-top: var(--s-3); font-size: var(--t-xs); color: var(--faint); text-align: center; }
 @media (max-width: 900px) { .shots figure:nth-child(2) { margin-top: 0; } }
 @media (max-width: 600px) {
