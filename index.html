@@ -187,11 +187,15 @@ section { padding-block: var(--s-9); }
 
 /* ── featured app ── */
 .featured { background: var(--surface-2); border-block: 1px solid var(--line); }
-/* minmax(0, …) matters: a plain fr track never shrinks below its content, and three
-   520px screenshots would push this column to ~1600px and squeeze the text beside it. */
-.showcase { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: var(--s-8); align-items: center; }
+/* The app block stacks: info on top, screenshots in a full-width row beneath, so each
+   screenshot gets ~300px instead of sharing half the page. minmax(0, …) on every track,
+   because a plain fr track never shrinks below its content. */
+.showcase { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-8); }
 .showcase > * { min-width: 0; }
-@media (max-width: 900px) { .showcase { grid-template-columns: minmax(0, 1fr); gap: var(--s-7); } }
+.info { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: var(--s-8); align-items: start; }
+@media (max-width: 900px) { .info { grid-template-columns: minmax(0, 1fr); gap: var(--s-5); } }
+.info .feats { margin-top: var(--s-8); }
+@media (max-width: 900px) { .info .feats { margin-top: 0; } }
 .app-id { display: flex; align-items: center; gap: var(--s-4); margin-bottom: var(--s-5); }
 .app-id img { width: 64px; height: 64px; border-radius: 16px; box-shadow: var(--e-2); }
 .app-id h2 { font-size: var(--t-xl); }
@@ -219,12 +223,12 @@ section { padding-block: var(--s-9); }
 .links a { color: var(--accent); text-decoration: none; font-weight: 600; }
 .links a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
-.shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-4); align-items: start; }
+.shots { display: grid; grid-template-columns: repeat(3, minmax(0, 300px)); justify-content: center; gap: var(--s-7); align-items: start; }
 .shots figure { margin: 0; }
 .shots figure:nth-child(2) { margin-top: var(--s-7); }
 .shots img { width: 100%; height: auto; aspect-ratio: 520 / 924; object-fit: cover; border-radius: var(--r-md); border: 1px solid var(--line); box-shadow: var(--e-3); }
-.shots figcaption { margin-top: var(--s-3); font-size: var(--t-xs); color: var(--faint); text-align: center; }
-@media (max-width: 900px) { .shots figure:nth-child(2) { margin-top: 0; } }
+.shots figcaption { margin-top: var(--s-4); font-size: var(--t-sm); color: var(--faint); text-align: center; }
+@media (max-width: 900px) { .shots { gap: var(--s-5); } .shots figure:nth-child(2) { margin-top: 0; } }
 @media (max-width: 600px) {
   .shots { grid-template-columns: repeat(3, 68%); max-width: none; overflow-x: auto; scroll-snap-type: x mandatory;
            margin-inline: calc(var(--s-4) * -1); padding: 0 var(--s-4) var(--s-3); }
@@ -358,6 +362,7 @@ footer { padding-block: var(--s-7); }
 
   <section id="apps" class="featured">
     <div class="wrap showcase">
+      <div class="info">
       <div>
         <p class="eyebrow">Our first app</p>
         <div class="app-id">
@@ -374,14 +379,6 @@ footer { padding-block: var(--s-7); }
           Buying or building a home in India costs far more than the price you're
           quoted. This adds up every charge, line by line, before you commit.
         </p>
-        <ul class="feats">
-          <li><b>Four property types</b> <span>— flat, house, plot, or plot + build</span></li>
-          <li><b>Itemized estimate</b> <span>— every cost on its own line</span></li>
-          <li><b>Stamp duty &amp; GST</b> <span>— by state, with sources</span></li>
-          <li><b>Fund check</b> <span>— savings vs. loan, short or surplus</span></li>
-          <li><b>Document checklist</b> <span>— tailored, saved as you go</span></li>
-          <li><b>EMI &amp; compass</b> <span>— payments, and door direction</span></li>
-        </ul>
         <p class="notice">
           An independent planning tool, not affiliated with any government entity.
           Figures are estimates, not advice. Sources:
@@ -391,6 +388,15 @@ footer { padding-block: var(--s-7); }
         <div class="links">
           <a href="https://dheerajdesigns.github.io/dream-home-privacy/">Privacy policy →</a>
         </div>
+      </div>
+      <ul class="feats">
+          <li><b>Four property types</b> <span>— flat, house, plot, or plot + build</span></li>
+          <li><b>Itemized estimate</b> <span>— every cost on its own line</span></li>
+          <li><b>Stamp duty &amp; GST</b> <span>— by state, with sources</span></li>
+          <li><b>Fund check</b> <span>— savings vs. loan, short or surplus</span></li>
+          <li><b>Document checklist</b> <span>— tailored, saved as you go</span></li>
+          <li><b>EMI &amp; compass</b> <span>— payments, and door direction</span></li>
+        </ul>
       </div>
       <div class="shots">
         <figure>
