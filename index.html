@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>dmagical apps</title>
-<meta name="description" content="dmagical apps by Dheeraj Designs — small, careful apps for the decisions that matter. Our first, Dream Home Budget Calculator, is in closed testing.">
+<meta name="description" content="dmagical apps by Dheeraj Designs — small, careful apps for the decisions that matter. Our first, HomeCost: Property Estimator, is live on Google Play.">
 <meta property="og:title" content="dmagical apps">
 <meta property="og:description" content="Small, careful apps for the decisions that matter. By Dheeraj Designs.">
 <meta property="og:type" content="website">
@@ -240,7 +240,7 @@ section { padding-block: var(--s-9); }
 .shots { display: grid; grid-template-columns: repeat(3, minmax(0, 300px)); justify-content: center; gap: var(--s-7); align-items: start; }
 .shots figure { margin: 0; }
 .shots figure:nth-child(2) { margin-top: var(--s-7); }
-.shots img { width: 100%; height: auto; aspect-ratio: 520 / 924; object-fit: cover; border-radius: var(--r-md); border: 1px solid var(--line); box-shadow: var(--e-3); }
+.shots img { width: 100%; height: auto; aspect-ratio: 520 / 1040; object-fit: cover; border-radius: var(--r-md); border: 1px solid var(--line); box-shadow: var(--e-3); }
 .shots figcaption { margin-top: var(--s-4); font-size: var(--t-sm); color: var(--faint); text-align: center; }
 @media (max-width: 900px) { .shots { gap: var(--s-5); } .shots figure:nth-child(2) { margin-top: 0; } }
 @media (max-width: 600px) {
@@ -363,9 +363,9 @@ footer { padding-block: var(--s-7); }
           only estimates, and stays out of your way.
         </p>
         <div class="cta-row">
-          <a class="btn btn-light" href="#apps">See our first app</a>
-          <a class="btn btn-ghost" href="#approach">How we build</a>
-        </div>
+          <a class="btn btn-light" href="https://play.google.com/store/apps/details?id=com.dheeraj.dreamhomecalculator">Get HomeCost on Google Play</a>
+          <a class="btn btn-ghost" href="#apps">See the app</a>
+                  </div>
       </div>
       <svg class="hero-mark" viewBox="0 0 512 512" aria-hidden="true"><use href="#dm-mark-light"/></svg>
     </div>
@@ -404,12 +404,12 @@ footer { padding-block: var(--s-7); }
       <div>
         <p class="eyebrow">Our first app</p>
         <div class="app-id">
-          <img src="img/dream-home-icon.png" alt="" width="64" height="64">
+          <img src="img/homecost-icon.png" alt="" width="64" height="64" style="border-radius:14px">
           <div>
-            <h2>Dream Home Budget Calculator</h2>
+            <h2>HomeCost: Property Estimator</h2>
             <div class="chips">
-              <span class="chip chip-gold">In closed testing</span>
-              <span class="chip chip-plain">Android · Coming to Google Play</span>
+              <span class="chip chip-gold">Live on Google Play</span>
+              <span class="chip chip-plain">Android · Free · English &amp; हिन्दी</span>
             </div>
           </div>
         </div>
@@ -424,7 +424,8 @@ footer { padding-block: var(--s-7); }
           <a href="https://ngdrs.gov.in/NGDRS_Website/">NGDRS</a> for stamp duty and registration.
         </p>
         <div class="links">
-          <a href="https://dheerajdesigns.github.io/dream-home-privacy/">Privacy policy →</a>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.dheeraj.dreamhomecalculator" style="background:var(--accent);color:var(--surface-2)">Download on Google Play</a>
+          <a href="https://dheerajdesigns.github.io/dream-home-privacy/" style="align-self:center">Privacy policy →</a>
         </div>
       </div>
       <ul class="feats">
@@ -433,21 +434,21 @@ footer { padding-block: var(--s-7); }
           <li><b>Stamp duty &amp; GST</b> <span>— by state, with sources</span></li>
           <li><b>Fund check</b> <span>— savings vs. loan, short or surplus</span></li>
           <li><b>Document checklist</b> <span>— tailored, saved as you go</span></li>
-          <li><b>EMI &amp; compass</b> <span>— payments, and door direction</span></li>
+          <li><b>EMI &amp; PDF report</b> <span>— monthly payments, a report to share</span></li>
         </ul>
       </div>
       <div class="shots">
         <figure>
-          <img src="img/1-home.jpg" alt="Home screen with property types." width="520" height="924" loading="lazy">
-          <figcaption>Pick a property</figcaption>
+          <img src="img/homecost-home.jpg" alt="HomeCost home screen with Start new estimate." width="520" height="1040" loading="lazy">
+          <figcaption>Start an estimate</figcaption>
         </figure>
         <figure>
-          <img src="img/3-total-and-breakdown.jpg" alt="Itemized cost breakdown." width="520" height="924" loading="lazy">
+          <img src="img/homecost-estimate.jpg" alt="Total cost with an itemized breakdown and loan needed." width="520" height="1040" loading="lazy">
           <figcaption>See every cost</figcaption>
         </figure>
         <figure>
-          <img src="img/4-fund-check.jpg" alt="Fund check showing a shortfall." width="520" height="924" loading="lazy">
-          <figcaption>Know your gap</figcaption>
+          <img src="img/homecost-emi.jpg" alt="EMI calculator with monthly payment." width="520" height="1040" loading="lazy">
+          <figcaption>Plan the EMI</figcaption>
         </figure>
       </div>
     </div>
@@ -459,7 +460,7 @@ footer { padding-block: var(--s-7); }
         <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c.4 4.6 2.4 6.6 7 7-4.6.4-6.6 2.4-7 7-.4-4.6-2.4-6.6-7-7 4.6-.4 6.6-2.4 7-7z"/><path d="M19 15c.2 2 1 2.8 3 3-2 .2-2.8 1-3 3-.2-2-1-2.8-3-3 2-.2 2.8-1 3-3z" opacity=".7"/></svg></div>
         <div>
           <h3>More apps on the way</h3>
-          <p>Dream Home is the first. dmagical will publish across more categories, and each new app will be listed here as it launches.</p>
+          <p>HomeCost is the first. dmagical will publish across more categories, and each new app will be listed here as it launches.</p>
         </div>
       </div>
     </div>
@@ -475,7 +476,7 @@ footer { padding-block: var(--s-7); }
         <span class="wordmark">dmagical <span class="soft">apps</span></span>
       </a>
       <nav>
-        <a href="https://dheerajdesigns.github.io/dream-home-privacy/">Dream Home privacy policy</a>
+        <a href="https://dheerajdesigns.github.io/dream-home-privacy/">HomeCost privacy policy</a>
         <a href="https://github.com/DheerajDesigns">GitHub</a>
       </nav>
       <span>&copy; 2026 Dheeraj Designs</span>
