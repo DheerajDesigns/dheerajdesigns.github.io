@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | dmagical apps</title>
+<meta name="description" content="This page does not exist.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="dmagical apps">
+<meta property="og:title" content="Page not found | dmagical apps">
+<meta property="og:description" content="This page does not exist.">
+<meta property="og:url" content="https://dheerajdesigns.github.io/">
+<meta property="og:image" content="https://dheerajdesigns.github.io/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="dmagical apps. Apps made by a designer, start to finish.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14161b" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preload" href="/fonts/poppins-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap bar">
+    <a class="lockup" href="/"><svg class="mark" viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="mk" x1="0" y1="0" x2="1" y2="1"><stop class="a" offset="0"/><stop class="b" offset="1"/></linearGradient></defs><rect width="512" height="512" rx="116" fill="url(#mk)"/><circle class="ink" cx="256" cy="317" r="52"/><path class="ink" d="M308 208v161"/><path class="spark" d="M308 128.500C311.500 147 318.300 153.800 336.800 157.300C318.300 160.800 311.500 167.600 308 186.100C304.500 167.600 297.700 160.800 279.200 157.300C297.700 153.800 304.500 147 308 128.500Z"/></svg>dmagical apps</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/#apps">Apps</a>
+      <a href="/#about">About</a>
+      <a class="wide" href="/#contact">Contact</a>
+      <button class="theme-btn" id="theme" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500" fill="none" stroke="currentColor" stroke-width="1.800"/><path d="M12 3.500a8.500 8.500 0 0 1 0 17Z" fill="currentColor"/></svg></button>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+  <section class="section">
+    <div class="wrap">
+      <h1>We couldn’t find that page</h1>
+      <p class="lead muted" style="margin-top:var(--s-4)">The address may have changed. The apps are all on the home page.</p>
+      <div class="actions"><a class="btn" href="/#apps">See the apps</a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-in">
+      <ul>
+        <li><a href="/homecost/">HomeCost</a></li>
+        <li><a href="https://dheerajdesigns.github.io/dream-home-privacy/">HomeCost privacy policy</a></li>
+        <li><a href="https://dheerajdesigns.github.io/dream-home-privacy/terms/">HomeCost terms</a></li>
+        <li><a href="https://github.com/DheerajDesigns">GitHub</a></li>
+      </ul>
+      <p>© 2026 dmagical apps, by Dheeraj Gangwani</p>
+      <p>Google Play and the Google Play logo are trademarks of Google LLC.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('theme').addEventListener('click', function () {
+  var root = document.documentElement;
+  var now = root.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  root.dataset.theme = now === 'dark' ? 'light' : 'dark';
+  try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+});
+</script>
+</body>
+</html>
